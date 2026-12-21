@@ -2,11 +2,11 @@
 
 A modern and responsive React website built using React.js, JavaScript, and CSS. This project demonstrates component-based development and navigation using React.
 
-##Live Demo:  https://react-router-tau-swart.vercel.app/
+## Live Demo:  https://react-router-tau-swart.vercel.app/
 
 Visit the live website to explore the project.
 
-##Features:
+## Features:
 
 **Responsive website design**
 
@@ -22,7 +22,7 @@ Visit the live website to explore the project.
 
 
 
-#Technologies Used:
+## Technologies Used:
 
 **React.js**
 
@@ -37,7 +37,7 @@ Visit the live website to explore the project.
 **React Router**
 
 
-#Live Deployment:
+## Live Deployment:
 This project is deployed on Vercel.
 
 **🔗 Live Website:** https://react-router-tau-swart.vercel.app/
